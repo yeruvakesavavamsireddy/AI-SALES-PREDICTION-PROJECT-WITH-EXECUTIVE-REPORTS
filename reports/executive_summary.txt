@@ -1,0 +1,6 @@
+AI Sales Prediction Report
+=========================
+Model Accuracy (R2): 85.61%
+Average Error (MAE): 4953.33
+
+Top Features: Marketing_Spend, Website_Visitors, Course_Price, Discount_Percentage, Month_Aug

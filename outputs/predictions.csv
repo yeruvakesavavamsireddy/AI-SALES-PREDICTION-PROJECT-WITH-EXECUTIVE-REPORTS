@@ -1,0 +1,13 @@
+Marketing_Spend,Website_Visitors,Course_Price,Discount_Percentage,sales,Month_Aug,Month_Dec,Month_Feb,Month_Jan,Month_Jul,Month_Jun,Month_Mar,Month_May,Month_Nov,Month_Oct,Month_Sep,predicted_sales
+5000,20000,50,10,45000,False,False,False,True,False,False,False,False,False,False,False,50140.0
+6000,22000,50,15,47000,False,False,True,False,False,False,False,False,False,False,False,49380.0
+7000,25000,52,10,52000,False,False,False,False,False,False,True,False,False,False,False,52320.0
+6500,24000,51,12,51000,False,False,False,False,False,False,False,False,False,False,False,51190.0
+8000,28000,53,18,58000,False,False,False,False,False,False,False,True,False,False,False,57750.0
+9000,30000,55,20,62000,False,False,False,False,False,True,False,False,False,False,False,61530.0
+8500,29000,54,15,60000,False,False,False,False,True,False,False,False,False,False,False,59620.0
+9500,32000,56,22,65000,True,False,False,False,False,False,False,False,False,False,False,63900.0
+7000,26000,52,10,54000,False,False,False,False,False,False,False,False,False,False,True,53220.0
+10000,35000,57,25,70000,False,False,False,False,False,False,False,False,False,True,False,64560.0
+11000,37000,58,30,75000,False,False,False,False,False,False,False,False,True,False,False,70720.0
+12000,40000,60,35,80000,False,True,False,False,False,False,False,False,False,False,False,73960.0
